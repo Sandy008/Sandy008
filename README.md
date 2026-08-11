@@ -7,7 +7,7 @@
 Building software at the intersection of **science, data, and intelligent systems**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sandy008-181717?style=flat-square&logo=github)](https://github.com/Sandy008)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sandesh-salunke-s0808/)
 
 </div>
 
@@ -134,7 +134,7 @@ The long-term goal is simple:
 ## 📫 Get in touch
 
 - GitHub: [@Sandy008](https://github.com/Sandy008)
-- LinkedIn: [LinkedIn profile](https://www.linkedin.com/)
+- LinkedIn: [LinkedIn profile](https://www.linkedin.com/in/sandesh-salunke-s0808/)
 
 ---
 
